@@ -1,0 +1,187 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  background: linear-gradient(135deg, #50207a 0%, #6a2a9e 100%);
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(80, 32, 122, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #838ce5;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6a73d1;
+}
+
+/* Table hover effects */
+.MuiTableRow-hover:hover {
+  background-color: rgba(131, 140, 229, 0.08) !important;
+}
+
+/* Button animations */
+.MuiButton-root {
+  transition: all 0.3s ease !important;
+}
+
+.MuiButton-root:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(131, 140, 229, 0.3) !important;
+}
+
+/* Card animations */
+.MuiCard-root {
+  transition: all 0.3s ease !important;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Paper elevation */
+.MuiPaper-root {
+  backdrop-filter: blur(10px) !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(131, 140, 229, 0.3) !important;
+}
+
+/* Input focus styles */
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #838ce5 !important;
+  border-width: 2px !important;
+}
+
+/* Select dropdown */
+.MuiSelect-icon {
+  color: #838ce5 !important;
+}
+
+/* Specific styling for Algorithm Selection dropdown only */
+.algorithm-dropdown-menu {
+  backdrop-filter: blur(25px) !important;
+  background: rgba(80, 32, 122, 0.85) !important;
+  border: 1px solid rgba(131, 140, 229, 0.5) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Custom scrollbar for algorithm dropdown */
+.algorithm-dropdown-menu::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.algorithm-dropdown-menu::-webkit-scrollbar-track {
+  background: rgba(80, 32, 122, 0.3);
+  border-radius: 4px;
+}
+
+.algorithm-dropdown-menu::-webkit-scrollbar-thumb {
+  background: #838ce5;
+  border-radius: 4px;
+}
+
+.algorithm-dropdown-menu::-webkit-scrollbar-thumb:hover {
+  background: #6a73d1;
+}
+
+.algorithm-dropdown-menu .MuiMenuItem-root {
+  color: #d6b9fc !important;
+  transition: all 0.3s ease !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+.algorithm-dropdown-menu .MuiMenuItem-root:hover {
+  background: rgba(131, 140, 229, 0.3) !important;
+  backdrop-filter: blur(15px) !important;
+  transform: translateX(5px) translateY(-2px) !important;
+  box-shadow: 0 4px 8px rgba(131, 140, 229, 0.3) !important;
+}
+
+.MuiMenuItem-root.Mui-selected {
+  background: rgba(131, 140, 229, 0.3) !important;
+}
+
+/* Input label styling */
+.MuiInputLabel-root {
+  color: rgba(214, 185, 252, 0.8) !important;
+}
+
+.MuiInputLabel-root.Mui-focused {
+  color: #d6b9fc !important;
+}
+
+/* Gradient animation for heading */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Pulse effect for heading hover */
+@keyframes pulse {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.loading {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .MuiContainer-root {
+    padding: 0 16px !important;
+  }
+
+  .MuiPaper-root {
+    padding: 16px !important;
+  }
+
+  .MuiTypography-h2 {
+    font-size: 1.8rem !important;
+  }
+
+  .MuiTypography-h5 {
+    font-size: 1.2rem !important;
+  }
+}
